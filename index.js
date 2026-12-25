@@ -5,7 +5,9 @@ const videos = [
     id: 1,
     creator: "@amaka_dev",
     caption: "Coding my own TikTok clone on a phone! 🔥",
-    url: "https://w3schools.com",
+   
+url: "https://w3schools.com/html/mov_bbb.mp4"
+
     likes: 301,
     comments: ["Clean code!", "Let's gooo 🚀", "Built on mobile!"]
   },
@@ -13,7 +15,10 @@ const videos = [
     id: 2,
     creator: "@lagos_vibes",
     caption: "Weekend energy ✨",
-    url: "https://mozilla.net",
+    url: "https://www.w3schools.com/html/mov_bbb.mp4",
+
+        
+
     likes: 2100,
     comments: ["Love this!", "So smooth"]
   }
@@ -50,10 +55,11 @@ const server = createServer((req, res) => {
     const creator = url.searchParams.get("creator") || "@oyebode_dev";
     const caption = url.searchParams.get("caption") || "My new video!";
     const newVideo = {
-      id: Date.now(),
+            url: "https://www.w3schools.com/html/mov_bbb.mp4",
+
       creator: creator.startsWith("@") ? creator : "@" + creator,
       caption,
-      url: "https://w3schools.com",
+      
       likes: 1,
       comments: ["First comment! 🔥"]
     };
