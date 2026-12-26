@@ -6,7 +6,8 @@ const videos = [
     creator: "@amaka_dev",
     caption: "Coding my own TikTok clone on a phone! 🔥",
    
-url: "https://w3schools.com/html/mov_bbb.mp4"
+    url: "https://www.w3schools.com/html/mov_bbb.mp4",
+
 
     likes: 301,
     comments: ["Clean code!", "Let's gooo 🚀", "Built on mobile!"]
