@@ -153,13 +153,13 @@ const server = createServer((req, res) => {
         }
         async function loadFeed() {
           const res = await fetch('/feed');
-          allVideos = await res.json();
+                    allVideos = await res.json();
           let html = '';
           for (const v of allVideos) {
             html += '<div class="card">' +
               '<video src="' + (localBlobs[v.id] || v.url) + '" autoplay loop muted playsinline onclick="this.muted = !this.muted"></video>' +
               '<div class="info">' +
-                '<div class="creator-link" onclick="openProfile(\'' + v.creator + '\')">' + v.creator + '</div>' +
+                '<div class="creator-link" data-creator="' + v.creator + '" onclick="openProfile(this.dataset.creator)">' + v.creator + '</div>' +
                 '<p style="margin-top:6px;font-size:14px;">' + v.caption + '</p>' +
               '</div>' +
               '<div class="actions">' +
@@ -170,6 +170,7 @@ const server = createServer((req, res) => {
           }
           document.getElementById('feed').innerHTML = html;
         }
+
 
         function openComments(id) {
           closeDrawers();
