@@ -3,7 +3,9 @@
 A full-stack vertical short-video social app built and deployed completely from a smartphone using Node.js, Vanilla JavaScript, GitHub, and Render.
 
 ## Live Demo
-- **App URL:** https://onrender.com
+- **App URL:** https:/tiktok-clone-qlb1.onrender.com
+
+
 
 ## Key Features
 - **Vertical Swipe Video Feed:** Full-screen scroll-snap video player with tap-to-mute/unmute audio.
